@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment and IDE settings
+.env
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Original datasets
+data/*.xlsx
+data/*.csv
+data/*.xls
+
+# Customer-level data
+outputs/customer_segments.csv
+outputs/customer_segmentation_report.xlsx
+images/customer_segmentation_3d.html
